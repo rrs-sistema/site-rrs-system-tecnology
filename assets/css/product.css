@@ -546,6 +546,24 @@ body.product-page.product-theme-festa {
   background: color-mix(in srgb, var(--product) 82%, black);
 }
 
+.product-custom-note {
+  margin: 0;
+  max-width: 560px;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 0.92rem;
+}
+
+.product-custom-note a {
+  color: #9fd8d2;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.product-custom-note a:hover {
+  color: var(--white);
+}
+
 .product-related {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
