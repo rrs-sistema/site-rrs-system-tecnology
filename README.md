@@ -7,7 +7,7 @@ Construído com **HTML, CSS e JavaScript**, com foco em identidade própria, res
 ## Principais funcionalidades
 
 - Apresentação dos produtos Reobote (PDV, Pedido Digital e Ordem de Serviços), RRS Gabarito e Faça a Festa
-- Páginas de detalhe por produto, com solicitação de versão de teste (PDV e Pedido Digital)
+- Páginas de detalhe por produto, com download Windows (portais oficiais) e/ou acesso web
 - Divulgação de desenvolvimento sob medida, integrações e consultoria
 - Formulário de contato com validação e suporte a Formspree
 - Páginas de Política de Privacidade e Exclusão de Dados
@@ -75,12 +75,17 @@ Cada produto tem galeria com abas no card e uma vitrine abaixo da seção de pro
 - `politica-faca-a-festa.html`
 - `exclusao-de-dados.html`
 
-PDV e Pedido Digital incluem uma seção para solicitar versão de teste. Quando os instaladores forem publicados em `assets/downloads/`, use estes nomes:
+As páginas de produto apontam aos portais oficiais de instalador (Firebase Hosting dos próprios apps), sem versionar `.exe` neste repositório:
 
-- `Reobote-PDV-Setup.exe`
-- `Reobote-Cardapio-Digital-Setup.exe`
+| Produto | Windows | Web |
+| --- | --- | --- |
+| Reobote PDV | https://reobote-pdv-updates.web.app/ | — (somente desktop) |
+| Pedido Digital | https://reobote-cardapio-updates.web.app/ | https://reobote-cardapio-digital-9260f.web.app |
+| Ordem de Serviços | sob solicitação (portal desktop ainda não público) | https://os-oficinas.web.app |
+| RRS Gabarito | sob solicitação (sem portal público) | https://gabarito-c0b19.web.app |
+| Faça a Festa | https://faca-a-festa.web.app/desktop/ | https://faca-a-festa.web.app/ |
 
-Coloque os executáveis nessa pasta com os nomes acima e religue os botões de download (veja `assets/downloads/README.md`).
+Detalhes em `assets/downloads/README.md`.
 
 ## Acesse o projeto
 
