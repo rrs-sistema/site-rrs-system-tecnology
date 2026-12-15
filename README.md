@@ -38,7 +38,7 @@ data-formspree-endpoint="https://formspree.io/f/xpqvqapz"
 O botão de WhatsApp na seção de contato usa o número **(41) 99208-8544**:
 
 ```html
-<body data-whatsapp="5541992088544">
+<body data-whatsapp="5541996938377">
 ```
 
 ## Telas dos produtos
